@@ -1,0 +1,11 @@
+MAREA · Tirá y ganá  (aplicación instalable, pantalla completa, funciona sin internet)
+
+CÓMO INSTALARLA EN LA TABLET
+1) Subí esta carpeta (todos los archivos) a un sitio con https, por ejemplo Netlify Drop (app.netlify.com/drop), GitHub Pages o el hosting de la marca.
+2) En la tablet abrí ese link:
+   - Android (Chrome): menú ⋮ > "Instalar aplicación" / "Agregar a la pantalla de inicio".
+   - iPad (Safari): botón Compartir > "Agregar a pantalla de inicio".
+   - Windows (Edge/Chrome): ícono de instalar en la barra de direcciones.
+3) Abrila desde el ícono "Marea": se ve a pantalla completa. Después de la primera vez funciona sin conexión.
+
+Sin hosting: se puede abrir index.html directo en la tablet (Chrome), pero no se instala como app; al primer toque entra en pantalla completa.
